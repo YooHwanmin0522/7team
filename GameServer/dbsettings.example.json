@@ -1,0 +1,5 @@
+{
+  "MySql": "Server=localhost;Port=3306;Database=maze;User ID=root;Password=YOUR_PASSWORD",
+  "Redis": "127.0.0.1:6379",
+  "Mongo": "mongodb://127.0.0.1:27017"
+}
